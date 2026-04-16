@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Refresher - Learning HTML, CSS & JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to Web Refresher!</h1>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content Section -->
+    <main>
+        <!-- Learning Topics List -->
+        <section class="list-section">
+            <h2>Learning Topics</h2>
+            <ul>
+                <li>HTML Semantic Tags</li>
+                <li>CSS Flexbox Layout</li>
+                <li>JavaScript DOM Manipulation</li>
+                <li>Form Validation</li>
+            </ul>
+        </section>
+
+        <!-- Interactive Features Section -->
+        <section class="interactive-section">
+            <!-- Feature 1: Change Text Button -->
+            <div class="feature">
+                <h3>Feature 1: Change Text</h3>
+                <p id="message">Click the button to change this text</p>
+                <button id="changeTextBtn">Change Text</button>
+            </div>
+
+            <!-- Feature 2: Counter -->
+            <div class="feature">
+                <h3>Feature 2: Counter</h3>
+                <p>Current Count: <span id="counter">0</span></p>
+                <button id="incrementBtn">Increment</button>
+            </div>
+
+            <!-- Feature 3: Form Validation -->
+            <div class="feature">
+                <h3>Feature 3: Form Validation</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <button type="submit">Submit</button>
+                </form>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Web Refresher. All rights reserved.</p>
+    </footer>
+
+    <!-- Link JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
